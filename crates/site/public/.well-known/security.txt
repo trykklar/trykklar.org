@@ -1,0 +1,7 @@
+Contact: mailto:security@trykklar.org
+Expires: 2027-11-15T00:00:00.000Z
+Encryption: https://trykklar.org/pgp-key.txt
+Acknowledgments: https://trykklar.org/hall-of-fame
+Preferred-Languages: en
+Canonical: https://trykklar.org/.well-known/security.txt
+Policy: https://trykklar.org/security-policy
