@@ -33,13 +33,12 @@ ignored under the hood:
   the XObjects Resource Dictionary but not present in the document stream, will be ignored when
   traversing via the Apryse ElementReader through a Page Content (and other nested content types).
   That is completly fine and correct for a conform PDF viewer, but not for a preflight tool.
-  Trykklar allows to see exactly, how the abstractions is working out in order to define custom
-  behaviour on demand, since it trykklar is walking on operator level through the document.
+  Trykklar allows to see exactly, how the abstraction is working out in order to define custom
+  behaviour on demand, since trykklar is walking on operator level through the document.
 - **Error handling**: Each field, resolved operator, graphics and content walker state is parsed in
   a lenient way to propagate the original error to the user, e.g. when the gs operator points to an
-  ExtGState with an overprint field that is a string intead of a boolean, this exact error is set to
-  the graphics state overprint such that further overprint evaluations must must consider that
-  error.
+  ExtGState with an overprint field that is a string intead of a booleaN, this exact error is set to
+  the graphics state overprint such that further overprint evaluations must consider that error.
 
 ## Goal
 
