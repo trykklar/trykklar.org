@@ -1,5 +1,5 @@
 [alias]
-xtask = "run -p xtask --"
+xtask = "run -p xtask --release"
 
 [target.aarch64-apple-darwin]
 rustflags = [
